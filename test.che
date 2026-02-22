@@ -1,0 +1,7 @@
+mostra "hola mundo!"
+mostra "este es nuestro compilador, che"
+che golazos = 10
+mostra golazos
+mostra "y ahora otro numero:"
+che messi = 30
+mostra messi
